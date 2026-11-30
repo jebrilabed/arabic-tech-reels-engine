@@ -5,3 +5,9 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Environment secrets
+.env
+
+# Local junction that mirrors the project skills under .agents/skills
+.claude/

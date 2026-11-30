@@ -1,0 +1,31 @@
+# Voice Comparison Test Script — Milestone 8
+# 
+# Use these sentences to test and compare voice modes:
+#   Mode A: Record your own voice reading these lines, then run process-voice.mjs
+#   Mode B: Generate using edge-tts (node scripts/generate-multilingual-tts.mjs)
+#
+# Record each test case separately for comparison.
+
+## Test Case 1: Arabic Only
+اليوم رح نتعلم كيف نبني تطبيقات ويب احترافية.
+
+## Test Case 2: Mixed Arabic + English Technical Terms
+اليوم رح نحكي عن React وكيف ممكن نستخدم Next.js لبناء تطبيقات أسرع.
+
+## Test Case 3: Dense Mixed — Multiple English Terms
+في هاد الفيديو، رح نشوف كيف نستخدم TypeScript مع Next.js وReact لبناء واجهات أسرع وأكثر أمانًا.
+
+## Test Case 4: AI/ML Technical Terms
+مع RAG واللغة النموذجية الكبيرة اللي بنسميها LLM، بنقدر نبني تطبيق AI يقدر يجاوب على أسئلة من بياناتك الخاصة.
+
+## Test Case 5: Abbreviations — API, REST, GraphQL
+اليوم رح نقارن بين REST API وGraphQL، وكيف كل واحد منهم يخدمك بطريقة مختلفة.
+
+## Test Case 6: English Sentence Only
+In this tutorial, we'll explore how TypeScript makes your code safer and more maintainable.
+
+## Test Case 7: Long Mixed Sentence (Full Reel Style)
+في هاد الفيديو رح نبني تطبيق ويب كامل باستخدام Next.js وTypeScript وPrisma وSupabase، مع نشر على Vercel ودعم للـ API بشكل احترافي.
+
+## Test Case 8: Short Hook
+هل بدك تبني تطبيقات React بشكل أسرع؟

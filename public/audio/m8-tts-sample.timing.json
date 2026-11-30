@@ -1,0 +1,120 @@
+{
+  "audioFile": "public/audio/m8-tts-sample.mp3",
+  "fps": 30,
+  "durationSec": 10.63,
+  "durationFrames": 319,
+  "segments": [
+    {
+      "text": "تعلّم بناء تطبيقات",
+      "lang": "ar",
+      "startSec": 0,
+      "endSec": 1.782,
+      "startFrame": 0,
+      "endFrame": 53
+    },
+    {
+      "text": "AI",
+      "lang": "en",
+      "startSec": 1.807,
+      "endSec": 2.21,
+      "startFrame": 54,
+      "endFrame": 66
+    },
+    {
+      "text": "الحديثة باستخدام",
+      "lang": "ar",
+      "startSec": 2.235,
+      "endSec": 3.721,
+      "startFrame": 67,
+      "endFrame": 112
+    },
+    {
+      "text": "React",
+      "lang": "en",
+      "startSec": 3.746,
+      "endSec": 4.222,
+      "startFrame": 112,
+      "endFrame": 127
+    },
+    {
+      "text": "و",
+      "lang": "ar",
+      "startSec": 4.247,
+      "endSec": 4.527,
+      "startFrame": 127,
+      "endFrame": 136
+    },
+    {
+      "text": "Next.js",
+      "lang": "en",
+      "startSec": 4.552,
+      "endSec": 5.356,
+      "startFrame": 137,
+      "endFrame": 161
+    },
+    {
+      "text": "و",
+      "lang": "ar",
+      "startSec": 5.381,
+      "endSec": 5.661,
+      "startFrame": 161,
+      "endFrame": 170
+    },
+    {
+      "text": "TypeScript",
+      "lang": "en",
+      "startSec": 5.686,
+      "endSec": 6.329,
+      "startFrame": 171,
+      "endFrame": 190
+    },
+    {
+      "text": "وكيف تربط",
+      "lang": "ar",
+      "startSec": 6.509,
+      "endSec": 7.582,
+      "startFrame": 195,
+      "endFrame": 227
+    },
+    {
+      "text": "LLM",
+      "lang": "en",
+      "startSec": 7.607,
+      "endSec": 8.113,
+      "startFrame": 228,
+      "endFrame": 243
+    },
+    {
+      "text": "مع",
+      "lang": "ar",
+      "startSec": 8.138,
+      "endSec": 8.535,
+      "startFrame": 244,
+      "endFrame": 256
+    },
+    {
+      "text": "API",
+      "lang": "en",
+      "startSec": 8.56,
+      "endSec": 9.131,
+      "startFrame": 257,
+      "endFrame": 274
+    },
+    {
+      "text": "عبر تقنية",
+      "lang": "ar",
+      "startSec": 9.156,
+      "endSec": 10.168,
+      "startFrame": 275,
+      "endFrame": 305
+    },
+    {
+      "text": "RAG",
+      "lang": "en",
+      "startSec": 10.193,
+      "endSec": 10.607,
+      "startFrame": 306,
+      "endFrame": 318
+    }
+  ]
+}
