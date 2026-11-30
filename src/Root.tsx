@@ -2,6 +2,33 @@ import { Composition, Folder } from "remotion";
 import { HelloWorld } from "./HelloWorld";
 import { Logo } from "./HelloWorld/Logo";
 import { Title } from "./HelloWorld/Title";
+import {
+  ArabicTechReel,
+  arabicTechReelSchema,
+} from "./compositions/ArabicTechReel";
+import { Milestone2VisualTest } from "./compositions/Milestone2VisualTest";
+import { WebsiteToolReviewSample } from "./compositions/WebsiteToolReviewSample";
+import { EducationalConceptSample } from "./compositions/EducationalConceptSample";
+import { AudioReelSample } from "./compositions/AudioReelSample";
+import {
+  DataDrivenReel,
+  calculateReelMetadata,
+  dataDrivenReelPropsSchema,
+} from "./compositions/DataDrivenReel";
+import { TechAiReelSample } from "./compositions/TechAiReelSample";
+import {
+  techAiZodReelScript,
+  webToolsRaySoReelScript,
+} from "./data/sampleReels";
+import { productionReel60sScript } from "./data/productionReel60s";
+import { REEL_SPEC } from "./config/brand";
+import { QualityTestReel, QUALITY_TEST_DURATION } from "./compositions/QualityTestReel";
+import {
+  MotionQualityTest,
+  MOTION_QUALITY_TEST_DURATION,
+} from "./compositions/MotionQualityTest";
+import { SoundDesignTest } from "./compositions/SoundDesignTest";
+import { MusicDesignTest } from "./compositions/MusicDesignTest";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -16,10 +43,7 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1920}
           height={1080}
-          defaultProps={{
-            logoColor1: "#91EAE4",
-            logoColor2: "#86A8E7",
-          }}
+          defaultProps={{ logoColor1: "#2aa8e0", logoColor2: "#0b84f3" }}
         />
         <Composition
           id="Title"
@@ -51,6 +75,130 @@ export const RemotionRoot: React.FC = () => {
         }}
       />
 
+      <Composition
+        id="ArabicTechReel"
+        component={ArabicTechReel}
+        schema={arabicTechReelSchema}
+        durationInFrames={REEL_SPEC.durationInFrames}
+        fps={REEL_SPEC.fps}
+        width={REEL_SPEC.width}
+        height={REEL_SPEC.height}
+        defaultProps={{
+          badgeText: "سلسلة الريلز التقنية",
+          titleText: "كيف تبني نظام إنتاج فيديوهات تقنية",
+          subtitleText:
+            "اختبار الهوية البصرية، الخط العربي، وظهور الشخصية الرسمية على الخلفية الداكنة.",
+        }}
+      />
+      <Folder name="Production">
+        <Composition
+          id="FullProductionReel60s"
+          component={DataDrivenReel}
+          schema={dataDrivenReelPropsSchema}
+          calculateMetadata={calculateReelMetadata}
+          durationInFrames={REEL_SPEC.durationInFrames}
+          fps={REEL_SPEC.fps}
+          width={REEL_SPEC.width}
+          height={REEL_SPEC.height}
+          defaultProps={{ script: productionReel60sScript }}
+        />
+        <Composition
+          id="DataDrivenTechAiReel"
+          component={DataDrivenReel}
+          schema={dataDrivenReelPropsSchema}
+          calculateMetadata={calculateReelMetadata}
+          durationInFrames={REEL_SPEC.durationInFrames}
+          fps={REEL_SPEC.fps}
+          width={REEL_SPEC.width}
+          height={REEL_SPEC.height}
+          defaultProps={{ script: techAiZodReelScript }}
+        />
+        <Composition
+          id="DataDrivenWebToolsReel"
+          component={DataDrivenReel}
+          schema={dataDrivenReelPropsSchema}
+          calculateMetadata={calculateReelMetadata}
+          durationInFrames={REEL_SPEC.durationInFrames}
+          fps={REEL_SPEC.fps}
+          width={REEL_SPEC.width}
+          height={REEL_SPEC.height}
+          defaultProps={{ script: webToolsRaySoReelScript }}
+        />
+      </Folder>
+      <Folder name="Tests">
+        <Composition
+          id="Milestone2VisualTest"
+          component={Milestone2VisualTest}
+          durationInFrames={300}
+          fps={REEL_SPEC.fps}
+          width={REEL_SPEC.width}
+          height={REEL_SPEC.height}
+        />
+        <Composition
+          id="TechAiReelSample"
+          component={TechAiReelSample}
+          durationInFrames={390}
+          fps={REEL_SPEC.fps}
+          width={REEL_SPEC.width}
+          height={REEL_SPEC.height}
+        />
+        <Composition
+          id="AudioReelSample"
+          component={AudioReelSample}
+          durationInFrames={420}
+          fps={REEL_SPEC.fps}
+          width={REEL_SPEC.width}
+          height={REEL_SPEC.height}
+        />
+        <Composition
+          id="WebsiteToolReviewSample"
+          component={WebsiteToolReviewSample}
+          durationInFrames={352}
+          fps={REEL_SPEC.fps}
+          width={REEL_SPEC.width}
+          height={REEL_SPEC.height}
+        />
+        <Composition
+          id="EducationalConceptSample"
+          component={EducationalConceptSample}
+          durationInFrames={420}
+          fps={REEL_SPEC.fps}
+          width={REEL_SPEC.width}
+          height={REEL_SPEC.height}
+        />
+        <Composition
+          id="QualityTestReel"
+          component={QualityTestReel}
+          durationInFrames={QUALITY_TEST_DURATION}
+          fps={REEL_SPEC.fps}
+          width={REEL_SPEC.width}
+          height={REEL_SPEC.height}
+        />
+        <Composition
+          id="MotionQualityTest"
+          component={MotionQualityTest}
+          durationInFrames={MOTION_QUALITY_TEST_DURATION}
+          fps={REEL_SPEC.fps}
+          width={REEL_SPEC.width}
+          height={REEL_SPEC.height}
+        />
+        <Composition
+          id="SoundDesignTest"
+          component={SoundDesignTest}
+          durationInFrames={MOTION_QUALITY_TEST_DURATION}
+          fps={REEL_SPEC.fps}
+          width={REEL_SPEC.width}
+          height={REEL_SPEC.height}
+        />
+        <Composition
+          id="MusicDesignTest"
+          component={MusicDesignTest}
+          durationInFrames={MOTION_QUALITY_TEST_DURATION}
+          fps={REEL_SPEC.fps}
+          width={REEL_SPEC.width}
+          height={REEL_SPEC.height}
+        />
+      </Folder>
     </>
   );
 };

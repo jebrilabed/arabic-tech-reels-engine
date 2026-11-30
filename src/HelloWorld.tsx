@@ -38,14 +38,35 @@ export const HelloWorld: React.FC<HelloWorldProps> = ({
       >
         <Logo
           name="Remotion logo"
-            logoColor1="#91EAE4"
+          logoColor1="#91EAE4"
           logoColor2="#86A8E7"
           style={{
-            translate: interpolate(frame, [25, 55], ["0px 0px", "0px -150px"], {
-              easing: Easing.spring({ damping: 100 }),
+            translate: interpolate(frame, [15, 23, 25, 48, 55, 74, 89, 120, 135], [
+              "0px -36.8px",
+              "-460.6px -48.4px",
+              "0px 0px",
+              "-464.5px -137.4px",
+              "0px -150px",
+              "457.5px -149.1px",
+              "229.3px -59.4px",
+              "374.9px -141px",
+              "-209px -146.1px"
+            ], {
+              easing: [Easing.linear, Easing.linear, Easing.spring({
+                damping: 100,
+                mass: 1,
+                stiffness: 100,
+                overshootClamping: false
+              }), Easing.spring({
+                damping: 100,
+                mass: 1,
+                stiffness: 100,
+                overshootClamping: false
+              }), Easing.linear, Easing.linear, Easing.linear, Easing.linear],
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
-            }),
+              outputType: "translate"
+            })
           }}
         />
         <Title
