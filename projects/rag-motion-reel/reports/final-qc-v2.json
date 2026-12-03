@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-02T18:40:18.104987+00:00",
+  "status": "passed",
+  "finalFile": "C:\\Users\\Jebril\\my-video\\projects\\rag-motion-reel\\exports\\rag-motion-reel-final-v2.mp4",
+  "video": {
+    "codec": "h264",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "durationSeconds": 38.0,
+    "frames": 1140
+  },
+  "audio": {
+    "codec": "aac",
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "durationSeconds": 38.0,
+    "meanVolumeDbfs": -19.8,
+    "maxPeakDbfs": -6.8,
+    "silenceDetected": false,
+    "voiceoverSources": [],
+    "spokenDialogue": false,
+    "sources": [
+      "C:\\Users\\Jebril\\my-video\\projects\\rag-motion-reel\\public\\audio\\music-bed.wav",
+      "C:\\Users\\Jebril\\my-video\\projects\\rag-motion-reel\\public\\audio\\sfx-whoosh-stem.wav",
+      "C:\\Users\\Jebril\\my-video\\projects\\rag-motion-reel\\public\\audio\\sfx-click-stem.wav",
+      "C:\\Users\\Jebril\\my-video\\projects\\rag-motion-reel\\public\\audio\\sfx-pop-stem.wav",
+      "C:\\Users\\Jebril\\my-video\\projects\\rag-motion-reel\\public\\audio\\sfx-beep-stem.wav",
+      "C:\\Users\\Jebril\\my-video\\projects\\rag-motion-reel\\public\\audio\\sfx-impact-stem.wav"
+    ]
+  },
+  "checks": {
+    "oneVideoStream": true,
+    "oneAudioStream": true,
+    "h264Aac": true,
+    "vertical1080x1920": true,
+    "thirtyFps": true,
+    "durationThirtyToFortyFiveSeconds": true,
+    "noVoiceoverOrDialogue": true,
+    "noClipping": true,
+    "noUnexpectedSilence": true
+  },
+  "notes": [
+    "Video is a muted Remotion render; only six local, original synthesized WAV files were mixed into the final.",
+    "Music fades from 36.45 s and the complete master mix fades out over the final 0.45 s.",
+    "Audio stems and event times are recorded in audio/audio-plan.json."
+  ]
+}

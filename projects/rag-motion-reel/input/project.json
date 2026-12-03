@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "rag-motion-reel",
+  "topic": {
+    "en": "How Does RAG Work?",
+    "ar": "كيف تعمل تقنية RAG؟"
+  },
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "fps": 30,
+    "durationFrames": 1140,
+    "durationSeconds": 38,
+    "videoCodec": "H.264",
+    "audioCodec": "AAC"
+  },
+  "renderEngine": "Remotion",
+  "hyperFrames": "Not used; unavailable in the local environment and not required for this composition.",
+  "audioPolicy": {
+    "voiceover": false,
+    "tts": false,
+    "spokenDialogue": false,
+    "backgroundMusic": "Original, non-vocal music generated locally with Python standard library synthesis.",
+    "soundEffects": "Original locally synthesized whoosh, click, pop, beep, and impact stems.",
+    "sourceAudioFilesReused": false
+  },
+  "visualStyle": {
+    "name": "Tech Motion Graphics",
+    "colors": {
+      "navy": "#0B1020",
+      "cyan": "#29DDE0",
+      "orange": "#FFAD24",
+      "offWhite": "#F4F4F8",
+      "mutedGray": "#9299AA"
+    },
+    "fontFamily": "Segoe UI, Arial, sans-serif",
+    "fontSource": "Locally installed system fonts only."
+  },
+  "createdFor": "Independent motion-graphics test project; existing projects and assets remain unchanged."
+}
