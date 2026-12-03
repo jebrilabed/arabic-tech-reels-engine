@@ -66,7 +66,9 @@ if (!existsSync(inputPath)) {
 const PRESETS = {
   podcast: {
     highPassHz:         80,
-    denoiseStrength:    0.5,   // arnndn model strength
+    denoiseNrDb:        10,    // afftdn noise reduction (dB)
+    denoiseNfDb:       -32,    // afftdn noise floor (dBFS)
+    presenceGainDb:     2.0,   // gentle 3.5kHz clarity boost
     compThresholdDb:   -18,
     compRatio:          3,
     compAttackMs:       5,
@@ -78,7 +80,9 @@ const PRESETS = {
   },
   broadcast: {
     highPassHz:         100,
-    denoiseStrength:    0.7,
+    denoiseNrDb:        14,
+    denoiseNfDb:       -28,
+    presenceGainDb:     3.0,
     compThresholdDb:   -20,
     compRatio:          4,
     compAttackMs:       3,
@@ -90,7 +94,9 @@ const PRESETS = {
   },
   gentle: {
     highPassHz:         60,
-    denoiseStrength:    0.3,
+    denoiseNrDb:        6,
+    denoiseNfDb:       -36,
+    presenceGainDb:     1.0,
     compThresholdDb:   -16,
     compRatio:          2,
     compAttackMs:       8,
@@ -102,7 +108,9 @@ const PRESETS = {
   },
   aggressive: {
     highPassHz:         100,
-    denoiseStrength:    0.9,
+    denoiseNrDb:        18,
+    denoiseNfDb:       -24,
+    presenceGainDb:     3.5,
     compThresholdDb:   -24,
     compRatio:          5,
     compAttackMs:       3,
@@ -130,13 +138,13 @@ function checkFfmpeg() {
     if (result.error) throw result.error;
     const versionLine = result.stdout.split("\n")[0];
     console.log(`✅  ${versionLine}`);
-    // Check arnndn
+    // Check afftdn & acompressor
     const filters = spawnSync(ffmpeg, ["-filters"], { encoding: "utf8" });
-    const hasArnndn = (filters.stdout + filters.stderr).includes("arnndn");
+    const hasAfftdn = (filters.stdout + filters.stderr).includes("afftdn");
     const hasAcompressor = (filters.stdout + filters.stderr).includes("acompressor");
-    console.log(`    arnndn filter: ${hasArnndn ? "✅ available" : "⚠️  NOT available (noise reduction will use highpass only)"}`);
+    console.log(`    afftdn filter: ${hasAfftdn ? "✅ available" : "⚠️  NOT available (noise reduction will use highpass only)"}`);
     console.log(`    acompressor:   ${hasAcompressor ? "✅ available" : "⚠️  NOT available (compression will be skipped)"}`);
-    return { hasArnndn, hasAcompressor };
+    return { hasAfftdn, hasAcompressor };
   } catch {
     console.error("❌  ffmpeg not found in PATH. Install from https://ffmpeg.org/download.html");
     process.exit(1);
@@ -178,38 +186,32 @@ function run(cmd, label) {
 function buildFilterChain(caps) {
   const filters = [];
 
-  // 1. Convert to mono if requested
-  if (keepMono) {
-    filters.push("aresample=48000");
-    filters.push("pan=mono|c0=0.5*c0+0.5*c1");
-  } else {
-    filters.push("aresample=48000");
-  }
+  // 1. Resample to 48kHz (mono/stereo handled via -ac flag)
+  filters.push("aresample=48000");
 
   // 2. High-pass filter — remove low-end rumble
   filters.push(`highpass=f=${cfg.highPassHz}`);
 
-  // 3. Neural noise reduction (arnndn) — if available
-  if (caps.hasArnndn) {
-    // arnndn works best at 1.0 strength for clean speech; moderate for accented speech
-    // Use the built-in 'bd' (babyDoll) model which is bundled with recent ffmpeg
-    // strength is 0–1 (we pass as model param: 0.5 = moderate)
-    filters.push(`arnndn=model=bd:mix=${cfg.denoiseStrength}`);
+  // 3. FFT noise reduction (afftdn) — preserves natural voice & dialect
+  if (caps.hasAfftdn) {
+    filters.push(`afftdn=nr=${cfg.denoiseNrDb}:nf=${cfg.denoiseNfDb}:tn=1`);
   } else {
-    // Fallback: gentle lowpass to reduce hiss
     filters.push("lowpass=f=12000");
   }
 
-  // 4. Compression — reduce dynamic range, even out volume
+  // 4. Gentle presence EQ for speech clarity
+  if (cfg.presenceGainDb > 0) {
+    filters.push(`equalizer=f=3500:t=q:w=1.5:g=${cfg.presenceGainDb}`);
+  }
+
+  // 5. Compression — reduce dynamic range, even out volume
   if (caps.hasAcompressor) {
     filters.push(
       `acompressor=threshold=${cfg.compThresholdDb}dB:ratio=${cfg.compRatio}:attack=${cfg.compAttackMs}:release=${cfg.compReleaseMs}:makeup=${cfg.compMakeupGainDb}dB`
     );
   }
 
-  // 5. Loudness normalization (EBU R128) — two-pass via loudnorm
-  //    We use linear mode here (single pass for speed); for maximum quality
-  //    use two-pass (see --two-pass flag below if you add it).
+  // 6. Loudness normalization (EBU R128)
   filters.push(
     `loudnorm=I=${cfg.targetLufs}:TP=${cfg.truePeakDb}:LRA=${cfg.lra}:print_format=summary`
   );
@@ -256,13 +258,15 @@ async function main() {
   // Build filter chain
   const filterChain = buildFilterChain(caps);
 
+  const acFlag = keepMono ? "-ac 1" : "";
+
   if (isPreview) {
     // Preview mode: produce a 10-second trimmed sample only
     console.log("\n👁️   PREVIEW MODE — processing first 10 seconds only\n");
     const previewPath = outputPath.replace(/\.mp3$/, "-preview.mp3");
     const previewFilterChain = `atrim=0:10,${filterChain}`;
     run(
-      `${ffmpeg} -y -i "${inputPath}" -af "${previewFilterChain}" -c:a libmp3lame -b:a 192k -ar 48000 "${previewPath}"`,
+      `${ffmpeg} -y -i "${inputPath}" -af "${previewFilterChain}" ${acFlag} -c:a libmp3lame -b:a 192k -ar 48000 "${previewPath}"`,
       "Rendering 10s preview"
     );
     const previewSize = statSync(previewPath).size;
@@ -275,7 +279,7 @@ async function main() {
 
   // Full processing
   run(
-    `${ffmpeg} -y -i "${inputPath}" -af "${filterChain}" -c:a libmp3lame -b:a 192k -ar 48000 "${outputPath}"`,
+    `${ffmpeg} -y -i "${inputPath}" -af "${filterChain}" ${acFlag} -c:a libmp3lame -b:a 192k -ar 48000 "${outputPath}"`,
     "Applying enhancement pipeline"
   );
 
@@ -291,7 +295,7 @@ async function main() {
   console.log("\n📋  Pipeline applied:");
   console.log(`   1. aresample → 48kHz mono`);
   console.log(`   2. highpass f=${cfg.highPassHz}Hz`);
-  console.log(`   3. ${caps.hasArnndn ? "arnndn neural denoiser (mix=" + cfg.denoiseStrength + ")" : "lowpass fallback (arnndn unavailable)"}`);
+  console.log(`   3. ${caps.hasAfftdn ? "afftdn FFT denoiser (nr=" + cfg.denoiseNrDb + "dB, nf=" + cfg.denoiseNfDb + "dBFS)" : "lowpass fallback (afftdn unavailable)"}`);
   console.log(`   4. ${caps.hasAcompressor ? "acompressor (threshold=" + cfg.compThresholdDb + "dB ratio=" + cfg.compRatio + ":1)" : "compression skipped"}`);
   console.log(`   5. loudnorm (${cfg.targetLufs} LUFS, TP ${cfg.truePeakDb} dBTP)`);
   console.log("\n💡  Next step:");
