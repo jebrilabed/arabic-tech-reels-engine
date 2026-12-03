@@ -34,6 +34,7 @@ import { JebrilPersonalBrandIntro11s } from "../projects/personal-brand-intro/sr
 import { JebrilPersonalBrandIntroV2 } from "../projects/personal-brand-intro/src/JebrilPersonalBrandIntroV2";
 import { JebrilPersonalBrandIntroV4 } from "../projects/personal-brand-intro/src/JebrilPersonalBrandIntroV4";
 import { JebrilPersonalBrandIntroV5 } from "../projects/personal-brand-intro/src/JebrilPersonalBrandIntroV5";
+import { PersonalBrandTeaser } from "../projects/personal-brand-teaser/src/PersonalBrandTeaser";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -241,6 +242,14 @@ export const RemotionRoot: React.FC = () => {
           id="JebrilPersonalBrandIntroV5"
           component={JebrilPersonalBrandIntroV5}
           durationInFrames={330}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="PersonalBrandTeaser"
+          component={PersonalBrandTeaser}
+          durationInFrames={450}
           fps={30}
           width={1080}
           height={1920}
