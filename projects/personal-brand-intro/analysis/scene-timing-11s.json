@@ -1,0 +1,68 @@
+{
+  "compositionId": "JebrilPersonalBrandIntro11s",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 330,
+    "durationSeconds": 11
+  },
+  "scenes": [
+    {
+      "name": "Opening / HELLO",
+      "startFrame": 0,
+      "endFrameExclusive": 49,
+      "startSeconds": 0,
+      "endSeconds": 1.6333,
+      "sourceReferencePhase": "0.0–1.75s",
+      "description": "Blueprint grid, off-white wipe, kinetic HELLO title and short cyan rule."
+    },
+    {
+      "name": "Human profile shadow / identity",
+      "startFrame": 37,
+      "endFrameExclusive": 101,
+      "startSeconds": 1.2333,
+      "endSeconds": 3.3667,
+      "sourceReferencePhase": "1.75–4.2s",
+      "description": "Reference-traced side-profile shadow scales from a close-up into a small lower-left figure. A moving field light and offset soft cast shadow add depth; JEBRIL AABED types on at frame 63."
+    },
+    {
+      "name": "Original eye / specialties",
+      "startFrame": 94,
+      "endFrameExclusive": 178,
+      "startSeconds": 3.1333,
+      "endSeconds": 5.9333,
+      "sourceReferencePhase": "4.2–7.3s",
+      "description": "A quiet pre-reveal resolves into a vertically opening aperture, camera push and pan, restrained catchlight sweep, then the two supplied professional titles. The supplied eye pixels and iris position remain unchanged."
+    },
+    {
+      "name": "Original portrait reveal",
+      "startFrame": 170,
+      "endFrameExclusive": 267,
+      "startSeconds": 5.6667,
+      "endSeconds": 8.9,
+      "sourceReferencePhase": "8.7–10.3s, compressed to retain brand readability",
+      "description": "The source portrait opens through a circular light aperture on frame 174, holds through a slow camera ease, then contracts into the closing transition. The supplied portrait is used directly without retouching or color changes."
+    },
+    {
+      "name": "Final brand / signature",
+      "startFrame": 258,
+      "endFrameExclusive": 330,
+      "startSeconds": 8.6,
+      "endSeconds": 11,
+      "sourceReferencePhase": "10.3–11.1s, expanded for the required two titles",
+      "description": "The final dark field resolves, JEBRIL AABED begins on the final strong accent at frame 286, then Frontend Developer and MERN Stack Developer appear and hold through frame 329."
+    }
+  ],
+  "transitions": [
+    { "from": "Opening", "to": "Human profile shadow", "startFrame": 37, "endFrameExclusive": 49, "style": "overlapped off-white wipe" },
+    { "from": "Human profile shadow", "to": "Original eye", "startFrame": 94, "endFrameExclusive": 101, "style": "field-light fade through the soundtrack quiet pocket" },
+    { "from": "Original eye", "to": "Original portrait", "startFrame": 170, "endFrameExclusive": 178, "style": "eye aperture closes as portrait iris opens" },
+    { "from": "Original portrait", "to": "Final brand", "startFrame": 258, "endFrameExclusive": 267, "style": "portrait aperture contracts into navy field" }
+  ],
+  "assetIntegrity": {
+    "eyeSha256": "A4018D2D58393E91A0073C6A32B1314AC682F4426C46F3533FC77368C487A635",
+    "portraitSha256": "274564E08E1504C74158D17BA216F647E7F121C5BBAAA4C3C1CBC93F7BA0DA25",
+    "note": "Original source images are used directly and remain byte-identical to the approved copies."
+  }
+}

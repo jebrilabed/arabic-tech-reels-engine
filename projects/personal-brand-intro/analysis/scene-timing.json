@@ -1,0 +1,108 @@
+{
+  "reference": {
+    "path": "references/reference-video.mp4",
+    "video": {
+      "codec": "h264",
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "frames": 333,
+      "durationSeconds": 11.1
+    },
+    "audio": {
+      "codec": "aac (HE-AAC)",
+      "sampleRate": 44100,
+      "channels": 2,
+      "containerDurationSeconds": 11.235601,
+      "decodedPcmDurationSeconds": 11.12,
+      "meanVolumeDb": -15.1,
+      "peakVolumeDb": -0.8
+    },
+    "visualPhasesApproximate": [
+      {
+        "startSeconds": 0.0,
+        "endSeconds": 1.75,
+        "description": "Dark blueprint grid resolves into a pale HELLO title with a fast type-on reveal."
+      },
+      {
+        "startSeconds": 1.75,
+        "endSeconds": 4.2,
+        "description": "A large silhouette and I'm label pull back while the creator name types on."
+      },
+      {
+        "startSeconds": 4.2,
+        "endSeconds": 7.3,
+        "description": "A small dot opens into a stylized eye; career lettering passes over it as the iris grows."
+      },
+      {
+        "startSeconds": 7.3,
+        "endSeconds": 8.7,
+        "description": "The eye closes into a pale field while compact role labels cycle into view."
+      },
+      {
+        "startSeconds": 8.7,
+        "endSeconds": 10.3,
+        "description": "A circular portrait reveal expands into a centered portrait with small lower-third labels."
+      },
+      {
+        "startSeconds": 10.3,
+        "endSeconds": 11.1,
+        "description": "The image closes to a dark field and a centered signature wordmark holds."
+      }
+    ],
+    "analysisArtifacts": [
+      "analysis/reference-all-frames-01.png through analysis/reference-all-frames-04.png: all 333 source frames in sequence",
+      "analysis/reference-quarter-second.png: source sampled every 0.25 seconds"
+    ]
+  },
+  "output": {
+    "compositionId": "JebrilPersonalBrandIntro",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 450,
+    "durationSeconds": 15,
+    "scenes": [
+      {
+        "name": "HELLO",
+        "startSeconds": 0,
+        "endSeconds": 2,
+        "startFrame": 0,
+        "endFrameExclusive": 60,
+        "description": "Grid opening, pale wipe, kinetic HELLO reveal."
+      },
+      {
+        "name": "Identity",
+        "startSeconds": 2,
+        "endSeconds": 5,
+        "startFrame": 60,
+        "endFrameExclusive": 150,
+        "description": "Abstract silhouette pulls down and left as JEBRIL AABED and SOFTWARE ENGINEER type on."
+      },
+      {
+        "name": "Eye and specialties",
+        "startSeconds": 5,
+        "endSeconds": 8,
+        "startFrame": 150,
+        "endFrameExclusive": 240,
+        "description": "The supplied eye photo opens through an oval mask and slowly zooms; both specialties appear."
+      },
+      {
+        "name": "Portrait",
+        "startSeconds": 8,
+        "endSeconds": 12,
+        "startFrame": 240,
+        "endFrameExclusive": 360,
+        "description": "A cyan point expands into the supplied portrait; the name and technology line sit on the lower third."
+      },
+      {
+        "name": "Final signature",
+        "startSeconds": 12,
+        "endSeconds": 15,
+        "startFrame": 360,
+        "endFrameExclusive": 450,
+        "description": "JEBRIL AABED and SOFTWARE ENGINEER resolve on navy and remain clear through the final frame."
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "composition": "JebrilPersonalBrandIntro",
+  "finalFile": {
+    "path": "exports/jebril-personal-brand-intro.mp4",
+    "container": "MP4",
+    "sizeBytes": 4685996,
+    "video": {
+      "codec": "H.264/AVC",
+      "profile": "High",
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9:16",
+      "fps": 30,
+      "frameCount": 450,
+      "durationSeconds": 15.0
+    },
+    "audio": {
+      "codec": "AAC-LC",
+      "sampleRateHz": 48000,
+      "channels": 2,
+      "startTimeSeconds": 0,
+      "durationSeconds": 15.019,
+      "encoderPaddingMsBeyondVideo": 19
+    },
+    "containerDurationSeconds": 15.019
+  },
+  "preview": {
+    "path": "preview/jebril-personal-brand-intro-preview-r2.mp4",
+    "width": 540,
+    "height": 960,
+    "fps": 30,
+    "videoDurationSeconds": 15.0,
+    "audioCodec": "AAC-LC",
+    "audioSampleRateHz": 48000,
+    "audioChannels": 2
+  },
+  "referenceAnalysis": {
+    "video": "720x1280, 30 fps, 333 frames, 11.1 seconds",
+    "audio": "one 44.1 kHz stereo HE-AAC stream; exact AAC packet copy and a decoded 48 kHz WAV are saved",
+    "allReferenceFramesContactSheets": [
+      "analysis/reference-all-frames-01.png",
+      "analysis/reference-all-frames-02.png",
+      "analysis/reference-all-frames-03.png",
+      "analysis/reference-all-frames-04.png"
+    ],
+    "quarterSecondSheet": "analysis/reference-quarter-second.png",
+    "sceneTiming": "analysis/scene-timing.json"
+  },
+  "approvedImages": {
+    "eye": {
+      "source": "references/jebril-eye.png",
+      "renderCopy": "public/projects/personal-brand-intro/references/jebril-eye.png",
+      "sourceSha256": "A4018D2D58393E91A0073C6A32B1314AC682F4426C46F3533FC77368C487A635",
+      "renderCopySha256": "A4018D2D58393E91A0073C6A32B1314AC682F4426C46F3533FC77368C487A635",
+      "byteIdentical": true,
+      "naturalColorPreserved": true
+    },
+    "portrait": {
+      "source": "references/jebril-portrait.png",
+      "renderCopy": "public/projects/personal-brand-intro/references/jebril-portrait.png",
+      "sourceSha256": "274564E08E1504C74158D17BA216F647E7F121C5BBAAA4C3C1CBC93F7BA0DA25",
+      "renderCopySha256": "274564E08E1504C74158D17BA216F647E7F121C5BBAAA4C3C1CBC93F7BA0DA25",
+      "byteIdentical": true,
+      "facialReshapingOrGeneration": false
+    }
+  },
+  "visualReview": {
+    "finalContactSheet": "analysis/final-contact-sheet.png",
+    "keyframeSheet": "analysis/final-keyframes.png",
+    "finalFrame": "analysis/final-frame.png",
+    "reviewedFrames": [36, 105, 195, 255, 330, 435, 449],
+    "status": "Passed: the opening, identity reveal, eye scene, portrait transition, portrait framing, final signature, and final frame were reviewed."
+  },
+  "contentChecks": {
+    "text": [
+      "HELLO",
+      "JEBRIL AABED",
+      "SOFTWARE ENGINEER",
+      "MERN STACK WEB DEVELOPER",
+      "AI ENGINEER"
+    ],
+    "englishOnly": true,
+    "socialHandlesAdded": false,
+    "voiceoverOrTtsAdded": false,
+    "brandPalette": ["#0B1020", "#29DDE0", "#FFAD24", "#F4F4F8", "#9299AA"]
+  },
+  "notes": [
+    "The source soundtrack is 11.120917 seconds after decoding. Its complete track is used, with an opening excerpt crossfaded to meet the 15-second runtime; no replacement music or generated sound effects were added.",
+    "The 450-frame H.264 video stream is exactly 15.000 seconds. The MP4 container reports 15.019 seconds because of AAC encoder-frame padding.",
+    "The reference font could not be identified from the supplied video; the composition uses Arial/Helvetica as a close sans-serif substitute."
+  ]
+}

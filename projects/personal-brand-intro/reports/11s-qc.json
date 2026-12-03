@@ -1,0 +1,78 @@
+{
+  "compositionId": "JebrilPersonalBrandIntro11s",
+  "output": {
+    "file": "exports/jebril-personal-brand-intro-11s.mp4",
+    "fileSizeBytes": 4137855,
+    "video": {
+      "codec": "H.264 High",
+      "width": 1080,
+      "height": 1920,
+      "frameRate": "30/1",
+      "frameCount": 330,
+      "durationSeconds": 11
+    },
+    "audio": {
+      "codec": "AAC-LC",
+      "sampleRateHz": 48000,
+      "channels": 2,
+      "streamDurationSeconds": 11.008,
+      "meanVolumeDbfs": -15,
+      "peakVolumeDbfs": -0.9,
+      "encoderPaddingNote": "The MP4 audio stream/container is 8 ms longer than the exact 11.000-second video stream due to AAC frame padding."
+    }
+  },
+  "preview": {
+    "file": "preview/jebril-personal-brand-intro-11s-preview.mp4",
+    "fileSizeBytes": 1735468,
+    "videoWidth": 540,
+    "videoHeight": 960,
+    "frameRate": "30/1",
+    "frameCount": 330,
+    "videoDurationSeconds": 11,
+    "audioCodec": "AAC-LC, stereo, 48000 Hz"
+  },
+  "checks": {
+    "videoFrameCountExact": true,
+    "resolutionExact": true,
+    "frameRateExact": true,
+    "h264DecodeErrors": 0,
+    "aacStereo48k": true,
+    "remotionRenderErrors": 0,
+    "typescriptNoEmit": "passed",
+    "ffmpegFullDecode": "passed",
+    "remotionStudioPreview": "passed; JebrilPersonalBrandIntro11s loaded in the local Studio tab and the preview frame displayed",
+    "unexpectedBlackSegmentsAtPixThreshold0_008": 0,
+    "assetLoads": "passed; both source images and soundtrack loaded in renders",
+    "originalEyeHashMatchesPublicCopy": "A4018D2D58393E91A0073C6A32B1314AC682F4426C46F3533FC77368C487A635",
+    "originalPortraitHashMatchesPublicCopy": "274564E08E1504C74158D17BA216F647E7F121C5BBAAA4C3C1CBC93F7BA0DA25",
+    "originalDecodedAudioHashMatchesPublicCopy": "194962CEAF7970CEB230AFA4B44D24401186DADABDC3C46D57638F63B011E0BB",
+    "previous15SecondRenderPreserved": true
+  },
+  "visualReview": {
+    "contactSheet": "analysis/11s-contact-sheet.png",
+    "keyframes": "analysis/11s-keyframes.png",
+    "eventFramesReviewed": [10, 32, 47, 63, 79, 95, 105, 114, 118, 132, 148, 159, 175, 199, 251, 261, 286, 296, 329],
+    "observations": [
+      "HELLO wipe and underline remain legible at phone scale.",
+      "A reference-traced profile silhouette pulls back while the name types on; its soft cast shadow moves separately.",
+      "The supplied eye image remains intact; an initial glint opens into the image on the 3.92-second impact.",
+      "The portrait opens through a circular aperture and remains recognizable during the camera ease.",
+      "Final name and both supplied role titles are fully present on frame 329."
+    ],
+    "finalFrameStill": "analysis/11s-final-frame.png"
+  },
+  "audioSyncReview": {
+    "onsetAndEnergyAnalysis": "analysis/music-analysis.json",
+    "frameEventMap": "analysis/music-sync-timeline.json",
+    "measuredPulseEstimateBpm": 114.2,
+    "tempoCaveat": "Tentative because this is an 11.12-second excerpt; 111.1 BPM is a close candidate and half/double time is plausible.",
+    "lastStrongAccentSeconds": 9.55,
+    "finalNameStartsFrame": 286,
+    "naturalFadeAtTrim": true,
+    "subjectivePlaybackNote": "The full rendered audio decoded successfully and its level/envelope was checked against visual cue frames. A subjective human listening pass was not available in this environment."
+  },
+  "knownLimitations": [
+    "The supplied eye is a single still. Iris movement is not fabricated; the image is animated by aperture, camera framing, and a restrained existing-catchlight sweep.",
+    "The BPM is an estimate from a short excerpt; visual cues are placed from the measured onset map rather than a claimed exact tempo grid."
+  ]
+}

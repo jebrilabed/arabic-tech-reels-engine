@@ -29,6 +29,11 @@ import {
 } from "./compositions/MotionQualityTest";
 import { SoundDesignTest } from "./compositions/SoundDesignTest";
 import { MusicDesignTest } from "./compositions/MusicDesignTest";
+import { JebrilPersonalBrandIntro } from "../projects/personal-brand-intro/src/JebrilPersonalBrandIntro";
+import { JebrilPersonalBrandIntro11s } from "../projects/personal-brand-intro/src/JebrilPersonalBrandIntro11s";
+import { JebrilPersonalBrandIntroV2 } from "../projects/personal-brand-intro/src/JebrilPersonalBrandIntroV2";
+import { JebrilPersonalBrandIntroV4 } from "../projects/personal-brand-intro/src/JebrilPersonalBrandIntroV4";
+import { JebrilPersonalBrandIntroV5 } from "../projects/personal-brand-intro/src/JebrilPersonalBrandIntroV5";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -197,6 +202,48 @@ export const RemotionRoot: React.FC = () => {
           fps={REEL_SPEC.fps}
           width={REEL_SPEC.width}
           height={REEL_SPEC.height}
+        />
+      </Folder>
+      <Folder name="Personal-Brand">
+        <Composition
+          id="JebrilPersonalBrandIntro"
+          component={JebrilPersonalBrandIntro}
+          durationInFrames={450}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="JebrilPersonalBrandIntro11s"
+          component={JebrilPersonalBrandIntro11s}
+          durationInFrames={330}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="JebrilPersonalBrandIntroV2"
+          component={JebrilPersonalBrandIntroV2}
+          durationInFrames={450}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="JebrilPersonalBrandIntroV4"
+          component={JebrilPersonalBrandIntroV4}
+          durationInFrames={330}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="JebrilPersonalBrandIntroV5"
+          component={JebrilPersonalBrandIntroV5}
+          durationInFrames={330}
+          fps={30}
+          width={1080}
+          height={1920}
         />
       </Folder>
     </>

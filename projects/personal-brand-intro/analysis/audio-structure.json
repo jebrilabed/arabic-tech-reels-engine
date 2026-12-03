@@ -1,0 +1,36 @@
+{
+  "source": {
+    "file": "references/reference-video.mp4",
+    "audioStreamCount": 1,
+    "codec": "AAC HE-AAC",
+    "sampleRateHz": 44100,
+    "channels": 2,
+    "sourceStreamDurationSeconds": 11.120907,
+    "containerDurationSeconds": 11.235601,
+    "decodedPcmDurationSeconds": 11.120917,
+    "meanVolumeDb": -15.1,
+    "peakVolumeDb": -0.8,
+    "structure": "One continuous mixed stereo track spans the reference. Music and any effects are embedded together; there is no separate audio stem."
+  },
+  "extraction": {
+    "packetCopy": "audio/original-soundtrack.m4a",
+    "decodedPcm": "audio/original-soundtrack-48k.wav",
+    "decodedPcmFormat": "24-bit PCM, 48000 Hz, stereo"
+  },
+  "finalArrangement": {
+    "file": "audio/original-soundtrack-15s.wav",
+    "durationSeconds": 15,
+    "format": "24-bit PCM, 48000 Hz, stereo",
+    "construction": "Full 11.120917-second decoded track plus a 4.229083-second excerpt from its opening, joined with a 0.35-second crossfade; final 0.9 seconds fade out.",
+    "sourceOnly": true,
+    "replacementMusicOrGeneratedSfx": false
+  },
+  "finalRender": {
+    "codec": "AAC-LC",
+    "sampleRateHz": 48000,
+    "channels": 2,
+    "startTimeSeconds": 0,
+    "durationSeconds": 15.019,
+    "note": "The video stream ends at 15.000 seconds. The AAC track includes 19 ms of encoder-frame padding."
+  }
+}

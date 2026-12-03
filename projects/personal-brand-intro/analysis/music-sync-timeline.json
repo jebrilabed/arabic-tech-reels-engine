@@ -1,0 +1,45 @@
+{
+  "compositionId": "JebrilPersonalBrandIntro11s",
+  "frameRate": 30,
+  "videoFrames": 330,
+  "sourceAudio": {
+    "file": "audio/original-soundtrack-48k.wav",
+    "decodedFormat": "24-bit PCM, 48000 Hz, stereo",
+    "decodedDurationSeconds": 11.120917,
+    "meanLevelDbfs": -15.07,
+    "peakLevelDbfs": -0.85,
+    "tempoEstimateBpm": 114.2,
+    "tempoConfidence": "Tentative: autocorrelation strength is modest on this 11.12-second excerpt; 111.1 BPM is a close candidate and half/double-time readings are possible.",
+    "analysis": "10 ms stereo RMS/peak envelope plus positive spectral flux from a Hann-windowed 2048-sample STFT with 480-sample hops. Onsets below 0.06 RMS are gated as low-level residuals. Full metrics and onset list are in music-analysis.json."
+  },
+  "outputAudio": {
+    "sourceOnly": true,
+    "replacementMusicOrAddedEffects": false,
+    "trimStartSeconds": 0,
+    "trimEndSeconds": 11,
+    "trimmedTailSeconds": 0.120917,
+    "reason": "The supplied source is already fading to near-silence at 11.0 seconds: 10.95 s measures -45.97 dBFS and 11.11 s measures -99.49 dBFS. The cut falls within this natural fade and avoids looping or changing the musical character.",
+    "renderFormat": "AAC-LC, stereo, 48000 Hz"
+  },
+  "events": [
+    { "timeSeconds": 0.34, "frame": 10, "type": "accent", "intensity": 0.612, "rms": 0.1605, "visual": "The off-white HELLO wipe begins resolving over the blueprint grid." },
+    { "timeSeconds": 1.05, "frame": 32, "type": "strong accent", "intensity": 0.847, "rms": 0.1112, "visual": "HELLO reaches its clean hold; cyan underline and orange endpoint settle." },
+    { "timeSeconds": 1.58, "frame": 47, "type": "strong beat", "intensity": 0.744, "rms": 0.1155, "visual": "The large profile shadow begins its first clear pull-back movement." },
+    { "timeSeconds": 2.11, "frame": 63, "type": "strong beat", "intensity": 0.926, "rms": 0.0931, "visual": "JEBRIL AABED begins typing in beside the moving shadow." },
+    { "timeSeconds": 2.64, "frame": 79, "type": "strong accent", "intensity": 0.96, "rms": 0.0984, "visual": "Shadow reaches its small lower-left mark; name and cyan rule hold." },
+    { "timeSeconds": 3.17, "frame": 95, "type": "transition onset", "intensity": 0.53, "rms": 0.1281, "visual": "Field fades toward the dark eye scene as the audio enters its measured quiet pocket." },
+    { "timeSeconds": 3.92, "frame": 118, "type": "large impact", "intensity": 0.585, "rms": 0.4553, "visual": "The original eye aperture expands from the centered prelight glint; the iris catches the first full reveal." },
+    { "timeSeconds": 4.41, "frame": 132, "type": "strong beat", "intensity": 0.831, "rms": 0.2133, "visual": "Camera push becomes more pronounced and Frontend Developer appears above the eye." },
+    { "timeSeconds": 4.94, "frame": 148, "type": "strong accent", "intensity": 0.776, "rms": 0.1422, "visual": "A restrained specular sweep crosses the existing eye photograph." },
+    { "timeSeconds": 5.3, "frame": 159, "type": "accent", "intensity": 0.613, "rms": 0.2177, "visual": "MERN Stack Developer replaces the first eye title." },
+    { "timeSeconds": 5.84, "frame": 175, "type": "strong accent", "intensity": 0.84, "rms": 0.1799, "visual": "Circular portrait reveal opens from a small centered light." },
+    { "timeSeconds": 6.64, "frame": 199, "type": "largest spectral onset", "intensity": 1.0, "rms": 0.1384, "visual": "Portrait reveal reaches its full field as the camera continues its eased push." },
+    { "timeSeconds": 6.75, "frame": 202, "type": "large amplitude accent", "intensity": 0.675, "rms": 0.3976, "visual": "Portrait push settles into a stable hold." },
+    { "timeSeconds": 8.36, "frame": 251, "type": "accent", "intensity": 0.538, "rms": 0.3349, "visual": "The portrait camera ease approaches its endpoint before the closing transition." },
+    { "timeSeconds": 8.71, "frame": 261, "type": "accent", "intensity": 0.583, "rms": 0.2181, "visual": "Portrait aperture closes and the final navy brand field resolves." },
+    { "timeSeconds": 9.55, "frame": 286, "type": "final strong accent", "intensity": 0.784, "rms": 0.103, "visual": "JEBRIL AABED begins the final signature reveal." },
+    { "timeSeconds": 9.87, "frame": 296, "type": "accent into fade", "intensity": 0.54, "rms": 0.1121, "visual": "Frontend Developer and MERN Stack Developer enter; the remaining title hold follows the soundtrack fade." },
+    { "timeSeconds": 10.35, "frame": 311, "type": "natural fade", "intensity": null, "rmsDbfs": -24.54, "visual": "Typography holds with minimal motion as source music drops below -24 dBFS." },
+    { "timeSeconds": 10.95, "frame": 329, "type": "near-silent ending", "intensity": null, "rmsDbfs": -45.97, "visual": "Final brand remains clear through the last video frame; source tail is already near-silent." }
+  ]
+}
