@@ -1,0 +1,25 @@
+{
+  "inspectedAt": "2026-12-02T17:22:16.6275385Z",
+  "original": {
+    "sha256": "894bd221a6c89b4b18c6868864aceaa00a917cd861de80bde6fa0d16fba7e2c6",
+    "relativePath": "input/voice-original.wav",
+    "codec": "pcm_s16le",
+    "maxPeakDbfs": -0.2,
+    "channels": 1,
+    "durationSec": 34.24,
+    "sizeBytes": 3287118,
+    "format": "wav",
+    "sampleRate": 48000
+  },
+  "working": {
+    "sampleRate": 48000,
+    "channels": 1,
+    "relativePath": "audio/working/voice-working.wav",
+    "durationSec": 34.24,
+    "codec": "pcm_s16le"
+  },
+  "silenceIntervals": [],
+  "warnings": [],
+  "originalUntouched": true,
+  "processing": "Lossless PCM working copy only. No denoise, EQ, normalization, translation, or voice generation was applied."
+}

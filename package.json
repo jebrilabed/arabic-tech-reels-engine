@@ -31,7 +31,9 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "video": "node scripts/video-cli.mjs",
+    "test:video": "node scripts/video.test.mjs"
   },
   "allowScripts": {
     "esbuild": false

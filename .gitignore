@@ -1,10 +1,33 @@
 node_modules
 dist
+build/
 .DS_Store
 .env
 
+# Python bytecode and HyperFrames local state
+**/__pycache__/
+motion-graphics/.hyperframes/
+motion-graphics/.thumbnails/
+
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Regenerable project renders and previews
+projects/**/renders/
+projects/**/exports/
+projects/**/preview/
+projects/**/analysis/*.mp4
+projects/**/analysis/*.png
+projects/**/reports/frames/
+projects/**/reports/full-frames/
+projects/**/input/*.backup-*
+projects/**/manifest.json.backup-*
+projects/rag-motion-reel/audio/*.wav
+projects/rag-motion-reel/public/audio/*.wav
+
+# Keep the reusable CLI demo recording; ignore its one-off processing variants.
+public/audio/recorded/user-recording-*
+!public/audio/recorded/user-recording-original.wav
 
 # Environment secrets
 .env

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "projectId": "rag-intro",
+  "createdAt": "2026-12-02T17:23:35.8955471Z",
+  "stages": {
+    "inspect": {
+      "inputFingerprint": "894bd221a6c89b4b18c6868864aceaa00a917cd861de80bde6fa0d16fba7e2c6",
+      "outputHashes": {
+        "input/inspection.json": "ebd708aabe04d896c0f513558e620f0c74fd21f27b8d26ed4ec47e5edd9fe898",
+        "audio/working/voice-working.wav": "055253ba27d37d9498e917a0c0c8b2f19648e9b78c307859c17f34960469411c"
+      },
+      "status": "complete",
+      "completedAt": "2026-12-02T17:23:35.8955471Z"
+    },
+    "transcribe": {
+      "inputFingerprint": "055253ba27d37d9498e917a0c0c8b2f19648e9b78c307859c17f34960469411c",
+      "outputHashes": {
+        "transcript/raw.json": "4e62d97b6b0998d2c0cde47ab79c55af0d545abe0a66230d691e0f33826a990d"
+      },
+      "status": "complete",
+      "completedAt": "2026-12-02T17:23:35.8955471Z"
+    },
+    "plan": {
+      "status": "complete",
+      "completedAt": "2026-12-02T17:23:37.570Z",
+      "inputFingerprint": "7e7d642a0fd59405d99a5280a79125f06893a81e48b5e8aa994696b5643c0e9e",
+      "outputHashes": {
+        "planning\\scene-plan.json": "345379633d5c84c26705b0552334100ffe6a50e4a89831239f7c08dee40c9ba5",
+        "planning\\storyboard.json": "05077b12d37733c929982df8331b921ec569e2605cf5a3c75f5c9073558f537a",
+        "planning\\assets-plan.json": "736b6926e4f0ff69c3b0a59065b8e55bcccece4c2940a6adabbe3b2009e0dfc9"
+      }
+    }
+  }
+}

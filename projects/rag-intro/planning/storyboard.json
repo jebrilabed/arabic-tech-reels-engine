@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "projectId": "rag-intro",
+  "topic": "كيف تعمل تقنية RAG؟",
+  "visualStyle": "Tech Motion Graphics",
+  "script": "تخيل تسأل الذكاء الاصطناعي عن معلومة موجودة داخل 1000 ملف... كيف سيجد الإجابة الصحيحة؟ هنا تأتي تقنية RAG.",
+  "approval": "review-required",
+  "alignment": {
+    "scriptWordCount": 18,
+    "transcriptWordCount": 59,
+    "wordErrorRate": 3.2777777777777777,
+    "matchedWordCount": 0,
+    "threshold": 0.2,
+    "timingSource": "whisper-dtw-estimated",
+    "warnings": [
+      "Script/transcript mismatch: word error rate 327.8% exceeds 20%. Edit the transcript or provide the complete spoken script, then re-plan."
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene-01",
+      "title": "تخيل تسأل الذكاء الاصطناعي",
+      "spokenText": "تخيل تسأل الذكاء الاصطناعي",
+      "storyBeat": "hook",
+      "visual": {
+        "type": "hook",
+        "purpose": "Introduce the spoken hook with a strong Arabic title",
+        "emphasis": []
+      },
+      "timing": null,
+      "transcriptWordIds": []
+    },
+    {
+      "id": "scene-02",
+      "title": "عن معلومة موجودة داخل 1000 ملف...",
+      "spokenText": "عن معلومة موجودة داخل 1000 ملف...",
+      "storyBeat": "problem",
+      "visual": {
+        "type": "documents",
+        "purpose": "Show a dense document field and emphasize only the spoken quantity",
+        "emphasis": [
+          "1000"
+        ]
+      },
+      "timing": null,
+      "transcriptWordIds": []
+    },
+    {
+      "id": "scene-03",
+      "title": "كيف سيجد الإجابة الصحيحة؟",
+      "spokenText": "كيف سيجد الإجابة الصحيحة؟",
+      "storyBeat": "question",
+      "visual": {
+        "type": "search",
+        "purpose": "Turn the spoken question into a visual search cue",
+        "emphasis": []
+      },
+      "timing": null,
+      "transcriptWordIds": []
+    },
+    {
+      "id": "scene-04",
+      "title": "هنا تأتي تقنية RAG.",
+      "spokenText": "هنا تأتي تقنية RAG.",
+      "storyBeat": "conclusion",
+      "visual": {
+        "type": "keyword",
+        "purpose": "Land on the spoken technical term without adding an explanation",
+        "emphasis": [
+          "RAG"
+        ]
+      },
+      "timing": null,
+      "transcriptWordIds": []
+    }
+  ],
+  "constraints": [
+    "No added spoken claims.",
+    "All scene timing comes from actual transcript word timestamps.",
+    "Speech subtitles remain on an independent timeline."
+  ]
+}
