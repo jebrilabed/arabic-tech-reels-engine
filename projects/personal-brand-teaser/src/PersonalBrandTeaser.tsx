@@ -833,7 +833,7 @@ const Scene04EyeReveal: React.FC = () => {
 };
 
 // ---------------------------------------------------------------------------
-// SCENE 5 (frames 389..449): FINAL DATE REVEAL ("11 / 12 / 2026" · "MY INTRO VIDEO")
+// SCENE 5 (frames 389..449): FINAL DATE REVEAL ("12 / 12 / 2026" · "MY INTRO VIDEO")
 // Lands on the 12.97s bass hit -> locks sharp on 13.13s climax peak (f394)
 // "MY INTRO VIDEO" enters on 13.53s string resolution and holds to 15.000s
 // ---------------------------------------------------------------------------
@@ -891,7 +891,7 @@ const Scene05FinalDate: React.FC = () => {
             textAlign: "center",
           }}
         >
-          <span style={{ color: BRAND.offWhite }}>11</span>
+          <span style={{ color: BRAND.offWhite }}>12</span>
           <span style={{ color: BRAND.cyan, margin: "0 18px" }}>/</span>
           <span style={{ color: BRAND.offWhite }}>12</span>
           <span style={{ color: BRAND.cyan, margin: "0 18px" }}>/</span>
@@ -950,7 +950,7 @@ export const PersonalBrandTeaser: React.FC = () => (
       </Sequence>
     </Track>
     <Track name="05 Date Reveal">
-      <Sequence name="11 / 12 / 2026 · MY INTRO VIDEO" from={389} durationInFrames={61}>
+      <Sequence name="12 / 12 / 2026 · MY INTRO VIDEO" from={389} durationInFrames={61}>
         <Scene05FinalDate />
       </Sequence>
     </Track>

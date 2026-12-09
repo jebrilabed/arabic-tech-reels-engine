@@ -1,6 +1,6 @@
 # Jebril Aabed — Personal Brand Teaser
 
-Independent 15-second (450-frame @ 30 fps), 1080×1920 vertical Instagram Reel teaser (`PersonalBrandTeaser`) designed to build curiosity ahead of the personal brand intro video on `11 / 12 / 2026`.
+Independent 15-second (450-frame @ 30 fps), 1080×1920 vertical Instagram Reel teaser (`PersonalBrandTeaser`) designed to build curiosity ahead of the personal brand intro video on `12 / 12 / 2026`.
 
 ## Structure
 
