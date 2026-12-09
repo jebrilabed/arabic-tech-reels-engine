@@ -35,6 +35,20 @@ import { JebrilPersonalBrandIntroV2 } from "../projects/personal-brand-intro/src
 import { JebrilPersonalBrandIntroV4 } from "../projects/personal-brand-intro/src/JebrilPersonalBrandIntroV4";
 import { JebrilPersonalBrandIntroV5 } from "../projects/personal-brand-intro/src/JebrilPersonalBrandIntroV5";
 import { PersonalBrandTeaser } from "../projects/personal-brand-teaser/src/PersonalBrandTeaser";
+import { R37Reel } from "../projects/R3.7-MCP-Skills-Plugins/src/R37Reel";
+import {
+  R37_DURATION_FRAMES,
+  R37_FPS,
+  R37_HEIGHT,
+  R37_WIDTH,
+} from "../projects/R3.7-MCP-Skills-Plugins/src/timeline";
+import { R71Reel } from "../projects/R7.1-Claude-Usage-Limits/src/R71Reel";
+import {
+  R71_DURATION_FRAMES,
+  R71_FPS,
+  R71_HEIGHT,
+  R71_WIDTH,
+} from "../projects/R7.1-Claude-Usage-Limits/src/timeline";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -206,6 +220,22 @@ export const RemotionRoot: React.FC = () => {
         />
       </Folder>
       <Folder name="Personal-Brand">
+        <Composition
+          id="R71ClaudeUsageLimits"
+          component={R71Reel}
+          durationInFrames={R71_DURATION_FRAMES}
+          fps={R71_FPS}
+          width={R71_WIDTH}
+          height={R71_HEIGHT}
+        />
+        <Composition
+          id="R37McpSkillsPlugins"
+          component={R37Reel}
+          durationInFrames={R37_DURATION_FRAMES}
+          fps={R37_FPS}
+          width={R37_WIDTH}
+          height={R37_HEIGHT}
+        />
         <Composition
           id="JebrilPersonalBrandIntro"
           component={JebrilPersonalBrandIntro}
